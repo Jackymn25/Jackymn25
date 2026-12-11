@@ -20,15 +20,11 @@
 
 ## About Me
 
-- **I'm doing double major in Computer Science & Statistics at the University of Toronto, currently taking:**
-- (**Fall 2026**): - CSC413H5, CSC420H5, CSC494H1, CSC490H1, CSC398H5
-- (**Winter 2027**): - CSC415H5, STA360H5, CSC369H1, CSC373H1, STA305H5
+- **I'm doing double major in Computer Science & Statistics at the University of Toronto**
 
 Courses I TAed: CSC207, STA258, STA107
 
 ### Career Path
-
-I worked as a Student Research Assistant at ECNU in 2022 and as an AI Agent Developer at ChaoXing in 2025. Since late 2025, I have been a Teaching Assistant and Research Assistant at the University of Toronto and a Research Assistant at UHN’s KITE Research Institute.
 
 📄 [View My Resume](./Resume_HaozheHuo.pdf)
 
